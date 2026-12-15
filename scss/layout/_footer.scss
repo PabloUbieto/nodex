@@ -1,0 +1,73 @@
+// ============================================================
+// Footer: pie de página
+// ============================================================
+
+@use "../base/variables" as *;
+
+.footer {
+    padding: $space-l $space-m $space-m;
+    color: $white;
+    background-color: $midnight;
+}
+
+.footer__brand {
+    margin-bottom: $space-l;
+    color: $titanium;
+}
+
+.footer__brand img {
+    width: auto;
+    height: 56px;
+    margin-bottom: $space-s;
+}
+
+.footer__group {
+    margin-bottom: $space-l;
+}
+
+.footer__title {
+    margin-bottom: $space-s;
+    font-size: 16px;
+}
+
+.footer__list li {
+    margin-bottom: $space-s;
+}
+
+.footer__link {
+    color: $titanium;
+}
+
+.footer__link:hover {
+    color: $white;
+}
+
+.footer__bottom {
+    padding-top: $space-m;
+    font-size: 14px;
+    color: $titanium;
+    border-top: 1px solid $titanium;
+}
+
+.footer__bottom p {
+    margin-bottom: $space-s;
+}
+
+
+@media (min-width: 768px) {
+    .footer__nav {
+        display: flex;
+    }
+
+    .footer__group {
+        width: 33.33%;
+    }
+
+    .footer__bottom {
+        display: flex;
+    }
+
+    .footer__bottom p:last-child {
+        margin-left: auto;
+    }
+}

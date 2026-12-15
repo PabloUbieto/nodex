@@ -1,0 +1,30 @@
+// ============================================================
+// Nav: menú de navegación
+// ============================================================
+
+@use "../base/variables" as *;
+
+.nav {
+    display: none;
+}
+
+.nav__list {
+    display: flex;
+    gap: $space-l;
+}
+
+.nav__link {
+    padding-bottom: 4px;
+    font-weight: 700;
+    border-bottom: 2px solid transparent;
+}
+
+.nav__link:hover {
+    border-bottom-color: $cyan;
+}
+
+@media (min-width: 768px) {
+    .nav {
+        display: block;
+    }
+}

@@ -1,86 +1,71 @@
-<p align="center">
-  <b>Español</b> | <a href="README.en.md">English</a>
-</p>
+# NODEX
 
-<h1 align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/nodex-logo-dark.png">
-    <img src="assets/branding/nodex-logo.png" alt="NODEX" width="420">
-  </picture>
-</h1>
+[English version](README.en.md)
 
-<p align="center">
-  Tienda online ficticia de accesorios tecnológicos premium para espacios de trabajo, con identidad de marca propia y diseño minimalista.
-</p>
+Maqueta web de **NODEX**, una tienda online ficticia de accesorios tecnológicos y de escritorio. Trabajo del primer trimestre de Diseño de Interfaces Web (DIW), 2º DAW, Centro San Valero.
 
-<p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT"></a>
-</p>
+**Autores:** Pablo Ubieto Foncillas y Álvaro López Martínez
 
-## Descripción
+## 0.1 La empresa y el objetivo del sitio
 
-NODEX es una marca ficticia de tecnología y accesorios premium para espacios de trabajo: estaciones de carga, iluminación, teclados y accesorios de conectividad. Este repositorio reúne su identidad de marca, el prototipo en Figma y la maqueta de su tienda online: una homepage y la ficha de producto de NODEX Dock.
+NODEX es una tienda online ficticia que vende accesorios tecnológicos y de escritorio, como soportes para portátil, cargadores inalámbricos, teclados, altavoces y cables. Su propuesta es ofrecer productos de diseño limpio y sencillo para montar un espacio de trabajo cómodo y ordenado.
 
-Los productos, precios y datos son ficticios y no se implementa funcionalidad real (carrito, pago, buscador, filtros).
+El objetivo del sitio es que el usuario pueda descubrir el catálogo desde la página de inicio y consultar con detalle cada producto. La web busca transmitir una imagen moderna, clara y fácil de usar, tanto en móvil como en ordenador.
 
-## Identidad de marca
+## 0.2 Páginas del sitio
 
-### Justificación del nombre y el logotipo
+| Página | Archivo | Tipo | Función |
+|---|---|---|---|
+| Homepage | `index.html` | Página de navegación | Presenta la tienda, las categorías y los productos destacados, y lleva al usuario a la ficha de producto. |
+| Producto | `product.html` | Página de contenido | Muestra la información detallada de los productos: imagen, descripción, precio y productos relacionados. |
 
-**NODEX** combina **«Nod-»** (*nodo*: el punto donde convergen energía, datos y conexiones) y **«-ex»** (*extensión* y *desk*: ampliar y ordenar el espacio de trabajo). Representa la idea de centralizar periféricos, carga, audio y accesorios en un punto limpio y funcional (*«Un escritorio, un solo cable»*).
+## 1. Guía de estilo
 
-El logotipo lo refleja con un hexágono isométrico cuyas tres aristas convergen en un nodo central cian.
+La guía completa está en [`docs/NODEX_GuiaDeEstilo.pdf`](docs/NODEX_GuiaDeEstilo.pdf).
 
-### Paleta de color
+- **Colores:** Midnight `#101B28`, Porcelain `#F4F6F8`, Electric Cyan `#43D7DF`, Titanium `#9AA8B5` y White `#FFFFFF`.
+- **Tipografías:** Arial para los títulos y Calibri para el texto y los botones.
+- **Iconos:** de línea, 24×24 px, trazo de 2 px y un solo color.
+- **Logo:** versión positiva sobre fondos claros y versión negativa sobre Midnight.
 
-| Color | HEX | Uso |
-|---|---|---|
-| Midnight | `#101B28` | Fondos oscuros y texto principal |
-| Porcelain | `#F4F6F8` | Fondos claros de las secciones |
-| Electric Cyan | `#43D7DF` | Color de acento: botones y elementos destacados |
-| Titanium | `#9AA8B5` | Texto secundario y bordes |
-| White | `#FFFFFF` | Superficies y tarjetas |
+## 2. Prototipo en Figma
 
-### Tipografías
+Wireframes de móvil y escritorio con una librería de componentes:
+https://www.figma.com/design/hIVS55D3vWGUrP68e62CyR
 
-| Fuente | Uso |
-|---|---|
-| Space Grotesk | Titulares |
-| Inter | Texto de párrafo e interfaz |
+## 3. Implementación
 
-## Tecnologías
+- HTML semántico organizado por bloques (`header`, `main`, `section`, `footer`).
+- Estilos con **Sass** y nomenclatura **BEM** (por ejemplo `product__name` y `button--outline`).
+- Diseño **Mobile First**: los estilos base son los de móvil y se amplían con `@media (min-width: 768px)`.
+- No se implementa la funcionalidad de la tienda, solo la maqueta.
 
-Figma (Sketchy Wireframes) · HTML5 semántico · SASS · BEM · Mobile First · Git y GitHub
-
-## Estructura
+### Estructura del proyecto
 
 ```
 nodex/
-├── .github/            # Workflow de comprobación, plantilla de PR y CODEOWNERS
-├── assets/branding/    # Logotipo e icono
-├── CONTRIBUTING.md     # Guía de contribución
-├── CONTRIBUTING.en.md  # Contribution guide
-├── LICENSE
-├── README.md
-└── README.en.md
+├── index.html
+├── product.html
+├── css/
+│   └── main.css
+├── scss/
+│   ├── main.scss
+│   ├── base/
+│   ├── layout/
+│   ├── components/
+│   └── pages/
+├── assets/
+│   ├── branding/
+│   ├── icons/
+│   └── img/products/
+└── docs/
+    └── NODEX_GuiaDeEstilo.pdf
 ```
 
-## Puesta en marcha
+### Cómo compilar los estilos
 
-Se completará cuando exista la maqueta.
+Los estilos se escriben en `scss/` y se compilan a `css/main.css` con la extensión Live Sass Compiler de VS Code.
 
-## Contribuir
+## Nota
 
-Las normas de trabajo (ramas, commits y Pull Requests) están en la [guía de contribución](CONTRIBUTING.md).
-
-## Aviso
-
-NODEX es un nombre de trabajo. No se ha verificado su disponibilidad en los registros de marcas (OEPM, EUIPO). El nombre, el logotipo y los textos de la marca se han creado con ayuda de IA.
-
-## Autores
-
-Pablo Ubieto Foncillas ([@PabloUbieto](https://github.com/PabloUbieto)) y Álvaro López Martínez ([@alvaaroms](https://github.com/alvaaroms)).
-
-## Licencia
-
-Este proyecto se publica bajo la [licencia MIT](LICENSE).
+Las imágenes de producto han sido generadas con IA y se usan solo con fines académicos.

@@ -1,0 +1,28 @@
+// ============================================================
+// Path: ruta de navegación
+// ============================================================
+
+@use "../base/variables" as *;
+
+.path {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: $space-m;
+}
+
+.path__list {
+    display: flex;
+    gap: $space-s;
+    font-size: 14px;
+}
+
+.path__list li:not(:last-child)::after {
+    margin-left: $space-s;
+    color: $titanium;
+    content: "/";
+}
+
+.path__link:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,48 @@
+// ============================================================
+// Header: cabecera de la página
+// ============================================================
+
+@use "../base/variables" as *;
+
+.header {
+    display: flex;
+    align-items: center;
+    padding: $space-s $space-m;
+    background-color: $white;
+    border-bottom: 1px solid $titanium;
+}
+
+.header__menu {
+    padding: $space-s;
+    background: none;
+    border: 0;
+}
+
+.header__logo {
+    margin-left: auto;
+}
+
+.header__logo img {
+    width: auto;
+    height: 56px;
+}
+
+.header__actions {
+    display: flex;
+    gap: $space-m;
+    margin-left: auto;
+}
+
+@media (min-width: 768px) {
+    .header__menu {
+        display: none;
+    }
+
+    .header__logo {
+        margin-left: 0;
+    }
+
+    .nav {
+        margin-left: auto;
+    }
+}
