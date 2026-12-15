@@ -1,0 +1,70 @@
+// ============================================================
+// Reset: estilos base y valores por defecto del navegador
+// ============================================================
+
+@use "variables" as *;
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: $font-text;
+    font-size: 16px;
+    color: $midnight;
+    background-color: $porcelain;
+}
+
+h1,
+h2,
+h3 {
+    font-family: $font-title;
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+h2 {
+    font-size: 24px;
+}
+
+h3 {
+    font-size: 20px;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    color: $midnight;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+@media (min-width: 768px) {
+    h1 {
+        font-size: 48px;
+    }
+
+    h2 {
+        font-size: 32px;
+    }
+
+    h3 {
+        font-size: 22px;
+    }
+}

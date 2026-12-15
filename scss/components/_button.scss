@@ -1,0 +1,33 @@
+// ============================================================
+// Button: botones
+// ============================================================
+
+@use "../base/variables" as *;
+
+.button {
+    display: inline-block;
+    padding: 12px 24px;
+    font-family: $font-text;
+    font-size: 15px;
+    font-weight: 700;
+    color: $midnight;
+    text-align: center;
+    background-color: $cyan;
+    border: 2px solid $cyan;
+    border-radius: $radius;
+}
+
+.button:hover {
+    opacity: 0.85;
+}
+
+.button--outline {
+    background-color: transparent;
+    border-color: $midnight;
+}
+
+.button--outline:hover {
+    color: $white;
+    background-color: $midnight;
+    opacity: 1;
+}

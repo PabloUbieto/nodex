@@ -1,0 +1,22 @@
+// ============================================================
+// NODEX - Hoja de estilos principal
+// ============================================================
+
+// Base
+@use "base/variables";
+@use "base/reset";
+
+// Layout
+@use "layout/header";
+@use "layout/footer";
+
+// Componentes
+@use "components/nav";
+@use "components/button";
+@use "components/category";
+@use "components/product";
+@use "components/path";
+
+// Páginas
+@use "pages/home";
+@use "pages/product-detail";

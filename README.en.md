@@ -1,86 +1,71 @@
-<p align="center">
-  <a href="README.md">Español</a> | <b>English</b>
-</p>
+# NODEX
 
-<h1 align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/nodex-logo-dark.png">
-    <img src="assets/branding/nodex-logo.png" alt="NODEX" width="420">
-  </picture>
-</h1>
+[Versión en español](README.md)
 
-<p align="center">
-  Fictional online store of premium tech accessories for workspaces, with its own brand identity and a minimalist design.
-</p>
+Web mockup of **NODEX**, a fictional online store of tech and desk accessories. First-term project for Web Interface Design (DIW), 2nd year of DAW, Centro San Valero.
 
-<p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT"></a>
-</p>
+**Authors:** Pablo Ubieto Foncillas and Álvaro López Martínez
 
-## About
+## 0.1 The company and the goal of the site
 
-NODEX is a fictional premium technology and workspace accessories brand: charging stations, lighting, keyboards and connectivity accessories. This repository brings together its brand identity, the Figma prototype and the mockup of its online store: a homepage and the NODEX Dock product page.
+NODEX is a fictional online store that sells tech and desk accessories, such as laptop stands, wireless chargers, keyboards, speakers and cables. Its idea is to offer products with a clean and simple design to build a comfortable and tidy workspace.
 
-Products, prices and data are fictional, and no real functionality is implemented (cart, checkout, search, filters).
+The goal of the site is to let users discover the catalog from the home page and check each product in detail. The website aims to convey a modern, clear and easy-to-use image, both on mobile and on desktop.
 
-## Brand identity
+## 0.2 Pages of the site
 
-### Name and logo rationale
+| Page | File | Type | Purpose |
+|---|---|---|---|
+| Homepage | `index.html` | Navigation page | Introduces the store, the categories and the featured products, and leads the user to the product page. |
+| Product | `product.html` | Content page | Shows detailed information about the products: image, description, price and related products. |
 
-**NODEX** combines **"Nod-"** (*node*: the point where power, data and connections converge) and **"-ex"** (*extension* and *desk*: expanding and organizing the workspace). It stands for centralizing peripherals, charging, audio and accessories in one clean, functional hub (*"One desk, one cable"*).
+## 1. Style guide
 
-The logo reflects this with an isometric hexagon whose three edges converge on a central cyan node.
+The full guide is in [`docs/NODEX_GuiaDeEstilo.pdf`](docs/NODEX_GuiaDeEstilo.pdf).
 
-### Color palette
+- **Colors:** Midnight `#101B28`, Porcelain `#F4F6F8`, Electric Cyan `#43D7DF`, Titanium `#9AA8B5` and White `#FFFFFF`.
+- **Typography:** Arial for headings and Calibri for body text and buttons.
+- **Icons:** line icons, 24×24 px, 2 px stroke and a single color.
+- **Logo:** positive version on light backgrounds and negative version on Midnight.
 
-| Color | HEX | Usage |
-|---|---|---|
-| Midnight | `#101B28` | Dark backgrounds and main text |
-| Porcelain | `#F4F6F8` | Light section backgrounds |
-| Electric Cyan | `#43D7DF` | Accent color: buttons and highlighted elements |
-| Titanium | `#9AA8B5` | Secondary text and borders |
-| White | `#FFFFFF` | Surfaces and cards |
+## 2. Figma prototype
 
-### Typography
+Mobile and desktop wireframes with a component library:
+https://www.figma.com/design/hIVS55D3vWGUrP68e62CyR
 
-| Font | Usage |
-|---|---|
-| Space Grotesk | Headings |
-| Inter | Body text and interface |
+## 3. Implementation
 
-## Tech stack
+- Semantic HTML organized in blocks (`header`, `main`, `section`, `footer`).
+- Styles written with **Sass** and **BEM** naming (for example `product__name` and `button--outline`).
+- **Mobile First** design: base styles are the mobile ones and are extended with `@media (min-width: 768px)`.
+- The store functionality is not implemented, only the mockup.
 
-Figma (Sketchy Wireframes) · Semantic HTML5 · SASS · BEM · Mobile First · Git and GitHub
-
-## Structure
+### Project structure
 
 ```
 nodex/
-├── .github/            # Check workflow, PR template and CODEOWNERS
-├── assets/branding/    # Logo and icon
-├── CONTRIBUTING.md     # Guía de contribución
-├── CONTRIBUTING.en.md  # Contribution guide
-├── LICENSE
-├── README.md
-└── README.en.md
+├── index.html
+├── product.html
+├── css/
+│   └── main.css
+├── scss/
+│   ├── main.scss
+│   ├── base/
+│   ├── layout/
+│   ├── components/
+│   └── pages/
+├── assets/
+│   ├── branding/
+│   ├── icons/
+│   └── img/products/
+└── docs/
+    └── NODEX_GuiaDeEstilo.pdf
 ```
 
-## Getting started
+### How to compile the styles
 
-To be completed once the mockup exists.
+Styles are written in `scss/` and compiled to `css/main.css` with the Live Sass Compiler extension for VS Code.
 
-## Contributing
+## Note
 
-Working rules (branches, commits and Pull Requests) are in the [contribution guide](CONTRIBUTING.en.md).
-
-## Notice
-
-NODEX is a working name. Its availability has not been checked in trademark registries (OEPM, EUIPO). The name, logo and brand texts were created with the help of AI.
-
-## Authors
-
-Pablo Ubieto Foncillas ([@PabloUbieto](https://github.com/PabloUbieto)) and Álvaro López Martínez ([@alvaaroms](https://github.com/alvaaroms)).
-
-## License
-
-This project is released under the [MIT license](LICENSE).
+The product images were generated with AI and are used for academic purposes only.

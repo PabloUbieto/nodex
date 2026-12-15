@@ -1,0 +1,36 @@
+// ============================================================
+// Category: categorías de la home
+// ============================================================
+
+@use "../base/variables" as *;
+
+.category {
+    display: block;
+    text-align: center;
+}
+
+.category__icon {
+    display: block;
+    width: 72px;
+    height: 72px;
+    margin: 0 auto $space-s;
+    background-color: $white;
+    border: 2px solid $titanium;
+    border-radius: 50%;
+    overflow: hidden;
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+}
+
+.category:hover .category__icon {
+    border-color: $cyan;
+}
+
+.category__name {
+    font-weight: 700;
+}
